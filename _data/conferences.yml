@@ -725,20 +725,6 @@
   - CAD
   - ARCH
   abstract_deadline: TBA
-- title: ISQED
-  year: 2027
-  id: isqed27
-  full_name: International Symposium on Quality Electronic Design
-  link: https://www.isqed.org/
-  deadline: '2026-10-25 23:59:59'
-  timezone: TBA
-  place: San Francisco, CA, USA
-  date: April 14-16, 2027
-  start: '2027-04-14'
-  end: '2027-04-16'
-  note: Extended deadline (original Sep 25, 2026)
-  sub:
-  - CAD
 - title: MLSys
   year: 2027
   id: mlsys27
@@ -754,30 +740,13 @@
   sub:
   - ARCH
   - APP
-- title: ARC
-  year: 2027
-  id: arc27
-  full_name: Applied Reconfigurable Computing
-  link: https://amor.cms.hu-berlin.de/~hubnermi/index.html
-  deadline: '2026-11-09 23:59:59'
-  abstract_deadline: TBA
-  timezone: TBA
-  place: Berlin, Germany
-  date: March 31 - April 2, 2027
-  start: '2027-03-31'
-  end: '2027-04-02'
-  sub:
-  - ARCH
-  - CAD
-  - APP
-  note: Extended deadline (original Oct 25, 2026)
 - title: Euromicro-PDP
   year: 2027
   id: pdp27
   full_name: Euromicro International Conference on Parallel, Distributed, and Network-Based Processing
   link: https://research.ac.upc.edu/PDP2027/
-  deadline: '2026-11-09 23:59:59'
-  abstract_deadline: '2026-11-09 23:59:59'
+  deadline: '2026-11-16 23:59:59'
+  abstract_deadline: '2026-11-16 23:59:59'
   timezone: UTC-12
   place: Barcelona, Spain
   date: March 17-19, 2027
@@ -801,6 +770,20 @@
   end: '2027-06-09'
   sub:
   - ARCH
+- title: ISQED
+  year: 2027
+  id: isqed27
+  full_name: International Symposium on Quality Electronic Design
+  link: https://www.isqed.org/
+  deadline: '2026-11-17 23:59:59'
+  timezone: America/Los_Angeles
+  place: San Francisco, CA, USA
+  date: April 14-16, 2027
+  start: '2027-04-14'
+  end: '2027-04-16'
+  note: Extended deadline (original Sep 25, 2026)
+  sub:
+  - CAD
 - title: DAC
   year: 2027
   id: dac27
@@ -835,7 +818,7 @@
   id: syscon27
   full_name: IEEE International Systems Conference
   link: https://www.ieeesyscon.org/
-  deadline: '2026-11-22 23:59:59'
+  deadline: '2026-11-24 23:59:59'
   timezone: TBA
   place: Vancouver, Canada
   date: April 12-15, 2027
@@ -843,6 +826,23 @@
   end: '2027-04-15'
   sub:
   - APP
+- title: ARC
+  year: 2027
+  id: arc27
+  full_name: Applied Reconfigurable Computing
+  link: https://amor.cms.hu-berlin.de/~hubnermi/index.html
+  deadline: '2026-11-27 23:59:59'
+  abstract_deadline: TBA
+  timezone: TBA
+  place: Berlin, Germany
+  date: March 31 - April 2, 2027
+  start: '2027-03-31'
+  end: '2027-04-02'
+  sub:
+  - ARCH
+  - CAD
+  - APP
+  note: Extended deadline (original Oct 25, 2026)
 - title: ISPASS
   year: 2027
   id: ispass27
@@ -863,8 +863,8 @@
   id: arcs27
   full_name: GI/ITG International Conference on Architecture of Computing Systems
   link: https://arcs-conference.org/
-  deadline: '2026-12-21 23:59:59'
-  abstract_deadline: '2026-12-14 23:59:59'
+  deadline: '2027-01-04 23:59:59'
+  abstract_deadline: '2026-12-28 23:59:59'
   timezone: UTC-12
   place: Magdeburg, Germany
   date: March 9-11, 2027
@@ -872,6 +872,7 @@
   end: '2027-03-11'
   sub:
   - ARCH
+  note: Extended deadline (original Dec 21, 2026)
 - title: FCCM
   year: 2027
   id: fccm27
@@ -888,6 +889,21 @@
   - ARCH
   - CAD
   - APP
+- title: RAW
+  year: 2027
+  id: raw27
+  full_name: Reconfigurable Architectures Workshop
+  link: https://raw.necst.it/
+  deadline: '2027-01-29 23:59:59'
+  abstract_deadline: TBA
+  timezone: UTC-12
+  place: Seattle, WA, USA
+  date: June 1, 2027
+  sub:
+  - ARCH
+  start: '2027-06-01'
+  end: '2027-06-01'
+  note: Held with IEEE IPDPS 2027
 - title: NEWCAS
   year: 2027
   id: newcas27
@@ -901,25 +917,12 @@
   full_name: IEEE International NEWCAS Conference
   start: '2027-06-20'
   end: '2027-06-23'
-- title: RAW
-  year: 2027
-  id: raw27
-  full_name: Reconfigurable Architectures Workshop
-  link: https://raw.necst.it/
-  deadline: TBA
-  abstract_deadline: TBA
-  timezone: TBA
-  place: TBA
-  date: TBA
-  sub:
-  - ARCH
-  last_deadline: '2026-02-07 23:59:59'
 - title: MWSCAS
   year: 2027
   id: mwscas27
   full_name: Midwest Symposium on Circuits and Systems
   link: https://www.mwscas.org/
-  deadline: TBA
+  deadline: '2027-03-08 23:59:59'
   abstract_deadline: TBA
   timezone: TBA
   place: Lafayette, Louisiana, USA
@@ -929,7 +932,21 @@
   sub:
   - ARCH
   - CAD
-  last_deadline: '2026-03-30 23:59:59'
+- title: SC
+  year: 2027
+  id: sc27
+  full_name: International Conference for High Performance Computing, Networking, Storage, and Analysis
+  link: https://sc27.supercomputing.org/
+  deadline: '2027-04-01 23:59:59'
+  abstract_deadline: '2027-03-25 23:59:59'
+  timezone: UTC-12
+  place: Denver, CO, USA
+  date: November 14-19, 2027
+  start: '2027-11-14'
+  end: '2027-11-19'
+  sub:
+  - ARCH
+  - APP
 - title: ISVLSI
   year: 2027
   id: isvlsi27
@@ -1179,3 +1196,50 @@
   - CAD
   - ARCH
   last_deadline: '2026-05-11 23:59:59'
+- title: CASES
+  year: 2027
+  id: cases27
+  full_name: International Conference on Compilers, Architectures and Synthesis for Embedded Systems
+  link: https://esweek.org/cases/
+  deadline: TBA
+  timezone: TBA
+  place: Long Beach, CA, USA
+  date: October 10-15, 2027
+  start: '2027-10-10'
+  end: '2027-10-15'
+  sub:
+  - ARCH
+  - CAD
+  - APP
+  last_deadline: '2026-03-30 23:59:59'
+- title: CODES-ISSS
+  year: 2027
+  id: codesisss27
+  full_name: International Conference on Hardware/Software Codesign and System Synthesis
+  link: https://esweek.org/codes-isss/
+  deadline: TBA
+  timezone: TBA
+  place: Long Beach, CA, USA
+  date: October 10-15, 2027
+  start: '2027-10-10'
+  end: '2027-10-15'
+  sub:
+  - CAD
+  - ARCH
+  last_deadline: '2026-03-30 23:59:59'
+- title: FPL
+  year: 2027
+  id: fpl27
+  full_name: International Conference on Field-Programmable Logic and Applications
+  link: https://2027.fpl.org/
+  deadline: TBA
+  timezone: TBA
+  place: Lyon, France
+  date: August 30 - September 3, 2027
+  start: '2027-08-30'
+  end: '2027-09-03'
+  sub:
+  - ARCH
+  - CAD
+  - APP
+  last_deadline: '2026-04-03 23:59:59'
